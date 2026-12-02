@@ -95,3 +95,10 @@ Environment: UAT
 Status: FAILED
 Python script failed with exit code 1.
 ========================================
+
+========================================
+Backup time: 2026-12-02 13:47:22 IST
+Environment: UAT
+Status: FAILED
+Python script failed with exit code 1.
+========================================
