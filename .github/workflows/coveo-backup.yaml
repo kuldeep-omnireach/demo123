@@ -21,9 +21,6 @@ on:
   repository_dispatch:
     types: [coveo-backup]
   
-  schedule:
-    - cron: '17,27,37 16 * * *'
-      timezone: 'Asia/Kolkata'
 
 permissions:
   contents: write
